@@ -1,0 +1,25 @@
+{
+  "name": "红中麻将 · 胜率助手",
+  "short_name": "红中麻将",
+  "description": "红中麻将胜率助手：单页离线蒙特卡洛打牌建议工具",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1317",
+  "theme_color": "#0e1317",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
